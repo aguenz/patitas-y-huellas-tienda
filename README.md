@@ -15,5 +15,5 @@ Catálogo de accesorios de paseo, descanso, juegos interactivos y alimentación 
 - **Google Fonts y CSS Background:** tipografías externas (`Fraunces` y `Nunito Sans`) y fondos con degradado e imagen.
 
 ## Enlaces
-- **Repositorio:** https://github.com/aguenz/patitas-y-huellas-tienda``
-- **Sitio en vivo:** https://aguenz.github.io/patitas-y-huellas-tienda/``   
+- **Repositorio:** https://github.com/aguenz/patitas-y-huellas-tienda
+- **Sitio en vivo:** https://aguenz.github.io/patitas-y-huellas-tienda
