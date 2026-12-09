@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patitas &amp; Huellas | Tienda Online para Perros y Gatos en Argentina</title>
+
+  <!-- Google Fonts: Fraunces (títulos editoriales cálidos) + Nunito Sans (cuerpo limpio y cercano) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra superior de beneficios -->
+  <div class="top-banner">
+    <p>Envío gratis en compras mayores a $ 60.000 · 10% OFF pagando por transferencia</p>
+  </div>
+
+  <header class="site-header" id="inicio">
+    <div class="container header-content">
+      <a href="#inicio" class="brand" aria-label="Patitas y Huellas - Inicio">
+        <span class="brand-mark" aria-hidden="true">&#128062;</span>
+        <span>Patitas &amp; Huellas</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#multimedia">Consejos</a></li>
+          <li><a href="#resenas">Opiniones</a></li>
+          <li><a href="#contacto" class="nav-cta">Consultas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero con imagen cálida y cercana -->
+    <section class="hero-section">
+      <div class="container hero-box">
+        <span class="badge">Tienda online para perros y gatos · Argentina</span>
+        <h1>Todo para mimar y cuidar a tu mejor amigo</h1>
+        <p>
+          Elegí pretales cómodos, camas súper suaves y juguetes pensados para su bienestar. Comprá fácil desde tu casa con envío rápido a todo el país.
+        </p>
+        <div class="hero-actions">
+          <a href="#productos" class="btn-primary">Ver los más elegidos</a>
+          <a href="#contacto" class="btn-secondary">Pedir asesoramiento</a>
+        </div>
+        <ul class="trust-pills" aria-label="Beneficios de compra">
+          <li>&#10003; 3 cuotas sin interés</li>
+          <li>&#10003; Envíos en el día en CABA y GBA</li>
+          <li>&#10003; Cambio de talle sin vueltas</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sección Productos (Flexbox) -->
+    <section id="productos" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Catálogo destacado</span>
+          <h2>Los favoritos de nuestros clientes</h2>
+          <p class="section-subtitle">
+            Seleccionamos los productos más pedidos por familias de todo el país. Si tenés dudas con el talle, escribinos y te ayudamos al toque.
+          </p>
+        </div>
+
+        <div class="products-flex">
+          <article class="product-card">
+            <div class="card-media">
+              <span class="product-tag">Más vendido</span>
+              <img
+                src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80"
+                alt="Perro usando un pretal acolchado cómodo"
+              />
+            </div>
+            <div class="card-body">
+              <span class="category">Paseo seguro</span>
+              <h3>Pretal Acolchado Anti-Tirón</h3>
+              <p>Se regula fácil en pecho y cuello, no roza y reparte la fuerza para pasear tranquilos.</p>
+              <div class="card-footer">
+                <div class="price-box">
+                  <span class="price">$ 28.500</span>
+                  <span class="installments">3 cuotas sin interés de $ 9.500</span>
+                </div>
+                <a href="#contacto" class="btn-card">Consultar talle</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <span class="product-tag tag-soft">Apta lavarropas</span>
+              <img
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+                alt="Gato descansando plácidamente"
+              />
+            </div>
+            <div class="card-body">
+              <span class="category">Descanso</span>
+              <h3>Cama Nube Anti-Estrés</h3>
+              <p>Bordes elevados para apoyar la cabeza y relleno mullido ideal para siestas largas.</p>
+              <div class="card-footer">
+                <div class="price-box">
+                  <span class="price">$ 44.900</span>
+                  <span class="installments">10% OFF por transferencia</span>
+                </div>
+                <a href="#contacto" class="btn-card">Consultar stock</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80"
+                alt="Perros jugando contentos al aire libre"
+              />
+            </div>
+            <div class="card-body">
+              <span class="category">Juego y olfato</span>
+              <h3>Juguete Dispensador Interactivo</h3>
+              <p>Rellenalo con sus snacks favoritos para entretenerlo y bajar la ansiedad en casa.</p>
+              <div class="card-footer">
+                <div class="price-box">
+                  <span class="price">$ 16.800</span>
+                  <span class="installments">Envío rápido a todo el país</span>
+                </div>
+                <a href="#contacto" class="btn-card">Lo quiero</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80"
+                alt="Gato curioso en su hogar"
+              />
+            </div>
+            <div class="card-body">
+              <span class="category">Hora de comer</span>
+              <h3>Comedero Doble Antideslizante</h3>
+              <p>Con bowls de acero inoxidable desmontables y base firme que no se corre ni vuelca.</p>
+              <div class="card-footer">
+                <div class="price-box">
+                  <span class="price">$ 22.000</span>
+                  <span class="installments">3 cuotas sin interés de $ 7.333</span>
+                </div>
+                <a href="#contacto" class="btn-card">Consultar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Multimedia -->
+    <section id="multimedia" class="section-block alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Cuidado y bienestar</span>
+          <h2>Consejos para disfrutar más cada día juntos</h2>
+          <p class="section-subtitle">
+            Mirá este video con recomendaciones prácticas sobre hábitos, juego y cuidados diarios para tu mascota.
+          </p>
+        </div>
+
+        <div class="media-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/LZ9AKsUCcTI"
+            title="Video sobre cuidado y bienestar de mascotas"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Reseñas (Grid) -->
+    <section id="resenas" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Experiencias reales</span>
+          <h2>Lo que cuentan quienes ya nos eligieron</h2>
+          <p class="section-subtitle">
+            Familias de distintos puntos del país que ya recibieron su pedido.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"El pretal le calzó bárbaro a Toby desde el primer paseo. Se nota que es súper cómodo y no le tira del cuello."</p>
+            <div class="reviewer">
+              <h3>Carolina Méndez</h3>
+              <span>Palermo, CABA · Compró Pretal Anti-Tirón</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Mía vio la cama nube y no salió más. Pedí a la mañana y al día siguiente ya la tenía en casa."</p>
+            <div class="reviewer">
+              <h3>Matías Rojas</h3>
+              <span>Vicente López, GBA · Compró Cama Nube</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"El juguete dispensador mantiene re entretenido a Bruno cuando salimos a trabajar y se banca todo."</p>
+            <div class="reviewer">
+              <h3>Sofía Navarro</h3>
+              <span>Córdoba Capital · Compró Dispensador</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Les escribí antes para confirmar el tamaño para mi gata, me respondieron enseguida y llegó impecable."</p>
+            <div class="reviewer">
+              <h3>Javier Silva</h3>
+              <span>Rosario, Santa Fe · Compró Comedero Doble</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Contacto (Formspree + Media Queries) -->
+    <section id="contacto" class="section-block alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Estamos para ayudarte</span>
+          <h2>¿Tenés dudas con un talle o envío? Escribinos</h2>
+          <p class="section-subtitle">
+            Dejanos tu consulta y te respondemos por correo con recomendaciones pensadas para tu mascota.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h3>Atención personalizada</h3>
+            <p>
+              Si no sabés qué medida elegir, contanos si tenés perro o gato, su peso aproximado y qué producto te gustó.
+            </p>
+            <ul class="contact-details">
+              <li><strong>Correo:</strong> hola@patitasyhuellas.com.ar</li>
+              <li><strong>Horario:</strong> Lunes a sábado, de 9 a 19 hs</li>
+              <li><strong>Medios de pago:</strong> Mercado Pago, transferencia (10% OFF) y tarjetas</li>
+              <li><strong>Envíos:</strong> Moto en el día (CABA y GBA) y Correo a todo el país</li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            action="https://formspree.io/f/TU_FORM_ID"
+            method="POST"
+          >
+            <div class="form-group">
+              <label for="nombre">¿Cómo te llamás?</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Ej: Lucía Gómez"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Tu correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="lucia@ejemplo.com.ar"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">¿En qué te podemos ayudar?</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="5"
+                placeholder="Ej: Hola, quiero saber qué talle de pretal me recomiendan para un perro de 14 kg..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Enviar consulta</button>
+            <p class="form-note">Te respondemos dentro del horario de atención, sin compromiso.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>Patitas &amp; Huellas</strong>
+        <p>&copy; 2026 Todos los derechos reservados · Envíos a toda Argentina.</p>
+      </div>
+      <a href="#inicio" class="back-top">Volver arriba &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
